@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    @apply bg-white text-gray-900;
+  }
+  .dark {
+    @apply bg-gray-900 text-gray-100;
+  }
+  body {
+    @apply bg-inherit text-inherit m-0 p-0 font-sans transition-colors duration-300;
+  }
+}
